@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penny Jar — Alder Household Budget</title>
+<meta name="description" content="Penny Jar keeps the Alder household's money in one place: income, spending, budgets, savings goals and monthly reports. Runs entirely offline in your browser.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="views.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">&#129531;</span>
+    <span class="brand-text"><strong>Penny Jar</strong><em id="brand-house">Alder household</em></span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+    <a href="#/goals" data-nav="goals">Savings goals</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <a class="add-quick" href="#/transactions?action=new">+ Add money move</a>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="sitefoot">
+  <p><strong>Penny Jar</strong> — the Alder household budget. Every figure on this site lives in your own browser (localStorage); nothing is sent anywhere, and the site makes no network requests at all.</p>
+  <p>Tip: change the month on the dashboard to look back, or open Settings to rename the household, move payday, or switch currency.</p>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
